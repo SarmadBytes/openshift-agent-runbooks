@@ -1,0 +1,5 @@
+snapshot-*/
+agent-session-*/
+must-gather*/
+*.kubeconfig
+kubeconfig
